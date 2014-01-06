@@ -24,8 +24,8 @@ Strict DLP Chinese 項目的SourceForge頁面：
 http://sourceforge.net/projects/specialdlp
 
 ---
-WARNING: Strict DLP Chinese(SDC) can be only used for academic exchanges witch follow GNU GPL License. Please do NOT use it for illegal ways in your country(ies).
-Confirm your need before using SDC. If you get some troublesome results or law problems about using SDC, at your own risk.
+WARNING: Strict DLP Chinese(SDC) is only for academic purpose which follows the GNU GPL License. Please do NOT use it illegally in your country(ies).
+Confirm your need before using SDC. Troublesome results or law problems are at your own risk.
 See GNU-GPL-v2.0 and Source-License before using source from SDC project.
 
 Strict DLP Chinese Blog：
