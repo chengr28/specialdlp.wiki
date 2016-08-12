@@ -17,3 +17,7 @@ https://sourceforge.net/projects/specialdlp
 全部 Strict DLP Chinese(SDC) 僅供學習交流，遵循 GUN GPL 通用公眾授權條款(GNU General Public License)，切勿將其用於任何非法用途！使用前請自行估量是否有擴充安裝 Strict DLP Chinese 的需要，如果不能清楚判斷而造成之不良後果，項目組所有成員均不負任何責任！<br />
 Strict DLP Chinese 項目的 Sourceforge 頁面：
 https://sourceforge.net/projects/specialdlp
+
+---
+### Contacts
+* Open a new issue here!
