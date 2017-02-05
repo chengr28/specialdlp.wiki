@@ -1,5 +1,5 @@
 ### WARNING
-**Strict DLP Chinese(SDC)** can be only used for academic exchanges witch follow some Licenses. Do NOT use it for illegal ways in your country(ies). Confirm your need before using SDC. If you get some troublesome results or law problems about using SDC, at your own risk. See LICENSE before using source from SDC project.
+**Strict DLP Chinese(SDC)** can be only used for academic exchanges witch follow some Licenses. Do NOT use it for illegal ways in your country(ies). Confirm your need before using SDC. If you get some troublesome results or law problems about using SDC, at your own risk. Read LICENSE before using source from SDC project.
 
 ---
 ### 特别声明
